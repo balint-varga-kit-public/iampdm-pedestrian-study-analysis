@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables / secrets
+.env
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Data files (see note below)
+data/
+*.csv
+*.xlsx
+*.parquet
+data/

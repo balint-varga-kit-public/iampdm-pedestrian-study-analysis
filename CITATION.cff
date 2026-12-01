@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite the article below."
+title: "Analysis scripts: AV-pedestrian simulator study (IAMPDM, RBDM, NIA)"
+type: software
+authors:
+  - family-names: Varga
+    given-names: Balint
+    affiliation: "Institute of Control Systems, Karlsruhe Institute of Technology (KIT)"
+    email: balint.varga2@kit.edu
+license: MIT
+preferred-citation:
+  type: article
+  # Update title, year, volume and DOI after acceptance.
+  title: "Interaction-Aware Model Predictive Decision-Making for Socially-Compliant Autonomous Driving in Mixed Urban Traffic Scenarios"
+  authors:
+    - family-names: Varga
+      given-names: Balint
+    - family-names: Brand
+      given-names: Thomas
+    - family-names: Schmitz
+      given-names: Marcus
+    - family-names: Hashemi
+      given-names: Ehsan
+  journal: "Transportation Engineering"
+  year: 2026
