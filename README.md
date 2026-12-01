@@ -4,7 +4,7 @@ Data analysis of the pedestrian simulator study in
 
 > B. Varga, T. Brand, M. Schmitz, E. Hashemi: *Interaction-Aware Model Predictive
 > Decision-Making for Socially-Compliant Autonomous Driving in Mixed Urban Traffic
-> Scenarios.* Transportation Engineering (under review).
+> Scenarios.* Submitted to Elsevier (under review).
 
 25 participants interacted as pedestrians with an automated vehicle controlled by
 three decision-making algorithms: IAMPDM (interaction-aware model predictive),
