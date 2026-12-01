@@ -21,8 +21,8 @@ INSTRUCTIONS = {"crossing": "Delayed Crossing", "not_crossing": "Delayed Remaini
 # Dropping the first attempt or the repeat gives the same scenario labels; the choice
 # only decides which recording of the block is used.
 DROP_BLOCKS = {
-    #3: ((3,), "NIA block recorded twice (blocks 3 and 4); the repeat is used"),
-    #9: ((4, 5), "blocks 4-5 repeated as blocks 6-7 after a restart; the repeat is used"),
+    3: ((3,), "NIA block recorded twice (blocks 3 and 4); the repeat is used"),
+    9: ((4, 5), "blocks 4-5 repeated as blocks 6-7 after a restart; the repeat is used"),
 }
 
 # Participants excluded from the objective analysis
