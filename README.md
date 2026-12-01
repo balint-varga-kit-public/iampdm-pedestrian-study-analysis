@@ -35,6 +35,7 @@ or the steps one by one (`python -m iampdm_study <step> --data-root <data root>`
 | `split` | splits the recordings into drives, controller blocks and scenarios | `split_data/NN/scenario_<k>_controlname_<algorithm>.asc`, `split_data/block_check.csv` |
 | `analyse` | metrics, scenario check, statistics, figures and tables of the paper | `results/`: `res_table_v2crossing.tex`, `res_table_v2not_crossing.tex`, `res_table_stats_objective.tex`, `0f_instruction_*.pdf`, `per_drive_metrics.csv`, `per_participant_metrics.csv`, `stats_objective.txt` |
 | `road-check` | how far the pedestrians went into the road (descriptive) | `results/pedestrian_road_check.csv`, `.txt` |
+| `trajectory` | speed and pedestrian profiles of one participant for the trajectory figure (`--participant 22 --drive mean`, or `--drive 1`, `2`, `3`) | `results/trajectory_P22_crossing_<drive>.dat`, `.png` |
 | `release` | reduced data set for sharing (only with the approval of WIVW) | `release/` |
 
 Without `--data-root`, the environment variable `IAMPDM_DATA_ROOT` or the folder
@@ -65,6 +66,9 @@ python -m pytest        # unit tests and an end-to-end test on synthetic data
    tests with Holm correction (effect size *r*); complete cases, no outlier removal.
    P21 is excluded (technical problems).
 
+The subjective ratings (Q2) are listed in Appendix B of the paper and were tested
+in the same way (Friedman, Wilcoxon signed-rank with Holm correction).
+
 **Changes compared with the first version of the paper:** the first splitting script
 changed the scenario with every block, which assigned drives to wrong scenarios; the
 corrected assignment agrees with the protocol and the pedestrian behaviour for all
@@ -87,6 +91,7 @@ iampdm_study/        the package (python -m iampdm_study <step>)
   analysis.py        step analyse
   tables.py, plots.py  LaTeX tables and box plots of the paper
   road_check.py      step road-check
+  trajectory.py      step trajectory
   release.py         step release
 tests/               synthetic recordings and tests (no study data)
 ```
